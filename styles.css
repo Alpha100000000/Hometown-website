@@ -1,0 +1,137 @@
+/* =========================
+   BASE STYLES
+========================= */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(
+    to bottom,
+    #ff9966,   /* orange */
+    #ff5e62,   /* coral */
+    #6a0572    /* deep purple */
+  );
+  color: #ffffff;
+}
+
+/* =========================
+   HEADER WITH IMAGE
+========================= */
+.header {
+  height: 60vh;
+  background-image: url("images/ABQNM.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Soft sunset overlay */
+.header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 153, 102, 0.15), /* very light orange */
+    rgba(255, 94, 98, 0.12),  /* very light coral */
+    rgba(106, 5, 114, 0.18)   /* very light purple */
+  );
+}
+
+/* Header text */
+.header-content {
+  position: relative;
+  text-align: center;
+  color: #ffffff;
+  padding: 0 16px;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+.header-content h1 {
+  font-size: 3rem;
+  margin: 0 0 10px;
+}
+
+.subheader {
+  font-size: 1.8rem;
+  margin: 0 0 12px;
+  font-weight: 600;
+}
+
+.header-content p {
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+.about,
+.gallery {
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #333;
+  padding: 40px 20px;
+  text-align: center;
+  margin: 40px auto;
+  max-width: 1000px;
+  border-radius: 12px;
+}
+
+.about {
+  max-width: 800px;
+}
+
+/* Headings */
+h2 {
+  color: #ff5e62; /* sunset coral */
+}
+
+/* =========================
+   GALLERY
+========================= */
+.gallery .images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(255, 94, 98, 0.6);
+}
+
+/* Captions */
+figure {
+  margin: 0;
+  text-align: center;
+}
+
+figcaption {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  background-color: #6a0572; /* deep sunset purple */
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
